@@ -46,6 +46,9 @@ I have developed so much respect for her and for everyone who is like her. I hav
 I have seen her in all the seasons, but she looked the most beautiful in spring. With pink flowers all over her head, she looked like a princess.
 
 She is the wild cherry tree, if you are still curious!
+<figure>
+  <img src="{{ site.baseurl }}/images/cherry_blossom.jpg" alt="cherry blossom">
+</figure>
 
 ## What Did I Learn from Her?
 
